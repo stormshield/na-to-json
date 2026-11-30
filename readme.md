@@ -20,7 +20,7 @@ L'application permet de :
 - **Identifier** le firewall de chaque sauvegarde : modèle et firmware affichés dès sa sélection, et, en option, écrits dans le JSON avec le numéro de série et la date de la sauvegarde,
 - **Automatiser** la conversion et la comparaison en ligne de commande.
 
-![Comparaison de deux sauvegardes](docs/images/fr/06-comparaison-unifiee.png)
+![Comparaison de deux sauvegardes](Docs/images/fr/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Les sauvegardes sont traitées exclusivement sur le poste de travail. Aucune donnée n'est transmise sur le réseau et les mots de passe ne sont jamais enregistrés.
@@ -92,7 +92,7 @@ The application allows you to:
 - **Identify** the firewall of each backup: model and firmware shown as soon as it is selected, and optionally written to the JSON with the serial number and backup date,
 - **Automate** conversion and comparison from the command line.
 
-![Comparison of two backups](docs/images/en/06-comparaison-unifiee.png)
+![Comparison of two backups](Docs/images/en/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Backups are processed only on the workstation. No data is sent over the network and passwords are never saved.
