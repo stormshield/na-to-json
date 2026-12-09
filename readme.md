@@ -15,7 +15,7 @@ naBackupToJson est une application Windows et Linux (Ubuntu) destinée à l'expl
 L'application permet de :
 
 - **Convertir** une sauvegarde de configuration (fichier `.na`) en un fichier JSON unique et structuré, prêt pour l'audit : les règles de filtrage et de NAT y figurent dans l'ordre d'évaluation du firewall, avec leurs séparateurs et leurs commentaires,
-- **Explorer** le contenu d'une sauvegarde avant de l'exporter : arborescence, recherche, filtres par type et lecture des fichiers de configuration,
+- **Explorer** le contenu d'une sauvegarde avant de l'exporter : arborescence, recherche, filtres par type et lecture des fichiers de configuration, avec recherche dans le fichier affiché et copie des lignes sélectionnées,
 - **Comparer** deux sauvegardes et identifier les éléments ajoutés, supprimés et modifiés,
 - **Identifier** le firewall de chaque sauvegarde : modèle et firmware affichés dès sa sélection, et, en option, écrits dans le JSON avec le numéro de série et la date de la sauvegarde,
 - **Automatiser** la conversion et la comparaison en ligne de commande.
@@ -87,7 +87,7 @@ naBackupToJson is a Windows and Linux (Ubuntu) application for working with conf
 The application allows you to:
 
 - **Convert** a configuration backup (`.na` file) into a single, structured JSON file, ready for audit: filter and NAT rules appear in the firewall evaluation order, with their separators and comments,
-- **Explore** the content of a backup before exporting it: tree, search, filters by type and reading of configuration files,
+- **Explore** the content of a backup before exporting it: tree, search, filters by type and reading of configuration files, with search in the file shown and copy of the selected lines,
 - **Compare** two backups and identify the items added, removed and modified,
 - **Identify** the firewall of each backup: model and firmware shown as soon as it is selected, and optionally written to the JSON with the serial number and backup date,
 - **Automate** conversion and comparison from the command line.
