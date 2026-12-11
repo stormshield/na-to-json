@@ -48,6 +48,7 @@ Pour installer et utiliser naBackupToJson :
 
 1. Lancez l'installateur, ou décompressez la version portable dans un dossier accessible en écriture,
 2. Copiez votre `decbackup.exe` dans le dossier de l'application, ou indiquez son emplacement dans **Paramètres** > **Chemin de decbackup.exe**,
+   > `decbackup.exe` est disponible sur [MyStormshield](https://mystormshield.eu/download/detailed?product=2&model=17) dans la section `Tools` => `Windows Binaries` ou `Linux Binaries`. 
 3. Lancez naBackupToJson,
 4. Déposez une sauvegarde `.na` sur la fenêtre, puis cliquez sur **Convertir**.
 
@@ -120,6 +121,7 @@ To install and use naBackupToJson:
 
 1. Run the installer, or extract the portable version into a writable folder,
 2. Copy your `decbackup.exe` into the application folder, or set its location in **Settings** > **Path to decbackup.exe**,
+   > `decbackup.exe` is available on [MyStormshield](https://mystormshield.eu/download/detailed?product=2&model=17) in the `Tools` => `Windows Binaries` or `Linux Binaries` section.
 3. Start naBackupToJson,
 4. Drop a `.na` backup on the window, then click **Convert**.
 
