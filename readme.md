@@ -14,13 +14,13 @@ naBackupToJson est une application Windows et Linux (Ubuntu) destinée à l'expl
 
 L'application permet de :
 
-- **Convertir** une sauvegarde de configuration (fichier `.na`) en un fichier JSON unique et structuré, prêt pour l'audit : les règles de filtrage et de NAT y figurent dans l'ordre d'évaluation du firewall, avec leurs séparateurs et leurs commentaires,
+- **Convertir** une sauvegarde de configuration (fichier `.na`) en un fichier JSON unique et structuré, prêt pour l'audit : les règles de filtrage et de NAT y figurent dans l'ordre d'évaluation du firewall, avec leurs séparateurs et leurs commentaires, et les listes d'enregistrements (comptes administrateurs, règles MIME, propositions de chiffrement VPN) y sont reprises ligne par ligne,
 - **Explorer** le contenu d'une sauvegarde avant de l'exporter : arborescence, recherche, filtres par type et lecture des fichiers de configuration, avec recherche dans le fichier affiché et copie des lignes sélectionnées,
 - **Comparer** deux sauvegardes et identifier les éléments ajoutés, supprimés et modifiés,
 - **Identifier** le firewall de chaque sauvegarde : modèle et firmware affichés dès sa sélection, et, en option, écrits dans le JSON avec le numéro de série et la date de la sauvegarde,
 - **Automatiser** la conversion et la comparaison en ligne de commande.
 
-![Comparaison de deux sauvegardes](Docs/images/fr/06-comparaison-unifiee.png)
+![Comparaison de deux sauvegardes](docs/images/fr/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Les sauvegardes sont traitées exclusivement sur le poste de travail. Aucune donnée n'est transmise sur le réseau et les mots de passe ne sont jamais enregistrés.
@@ -48,6 +48,7 @@ Pour installer et utiliser naBackupToJson :
 
 1. Lancez l'installateur, ou décompressez la version portable dans un dossier accessible en écriture,
 2. Copiez votre `decbackup.exe` dans le dossier de l'application, ou indiquez son emplacement dans **Paramètres** > **Chemin de decbackup.exe**,
+   > `decbackup.exe` est disponible sur [MyStormshield](https://mystormshield.eu/download/detailed?product=2&model=17) dans la section `Tools` => `Windows Binaries` ou `Linux Binaries`. 
 3. Lancez naBackupToJson,
 4. Déposez une sauvegarde `.na` sur la fenêtre, puis cliquez sur **Convertir**.
 
@@ -86,13 +87,13 @@ naBackupToJson is a Windows and Linux (Ubuntu) application for working with conf
 
 The application allows you to:
 
-- **Convert** a configuration backup (`.na` file) into a single, structured JSON file, ready for audit: filter and NAT rules appear in the firewall evaluation order, with their separators and comments,
+- **Convert** a configuration backup (`.na` file) into a single, structured JSON file, ready for audit: filter and NAT rules appear in the firewall evaluation order, with their separators and comments, and lists of records (administrator accounts, MIME rules, VPN encryption proposals) are kept line by line,
 - **Explore** the content of a backup before exporting it: tree, search, filters by type and reading of configuration files, with search in the file shown and copy of the selected lines,
 - **Compare** two backups and identify the items added, removed and modified,
 - **Identify** the firewall of each backup: model and firmware shown as soon as it is selected, and optionally written to the JSON with the serial number and backup date,
 - **Automate** conversion and comparison from the command line.
 
-![Comparison of two backups](Docs/images/en/06-comparaison-unifiee.png)
+![Comparison of two backups](docs/images/en/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Backups are processed only on the workstation. No data is sent over the network and passwords are never saved.
@@ -120,6 +121,7 @@ To install and use naBackupToJson:
 
 1. Run the installer, or extract the portable version into a writable folder,
 2. Copy your `decbackup.exe` into the application folder, or set its location in **Settings** > **Path to decbackup.exe**,
+   > `decbackup.exe` is available on [MyStormshield](https://mystormshield.eu/download/detailed?product=2&model=17) in the `Tools` => `Windows Binaries` or `Linux Binaries` section.
 3. Start naBackupToJson,
 4. Drop a `.na` backup on the window, then click **Convert**.
 
