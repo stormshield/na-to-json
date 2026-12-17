@@ -20,7 +20,7 @@ L'application permet de :
 - **Identifier** le firewall de chaque sauvegarde : modèle et firmware affichés dès sa sélection, et, en option, écrits dans le JSON avec le numéro de série et la date de la sauvegarde,
 - **Automatiser** la conversion et la comparaison en ligne de commande.
 
-![Comparaison de deux sauvegardes](docs/images/fr/06-comparaison-unifiee.png)
+![Comparaison de deux sauvegardes](Docs/images/fr/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Les sauvegardes sont traitées exclusivement sur le poste de travail. Aucune donnée n'est transmise sur le réseau et les mots de passe ne sont jamais enregistrés.
@@ -41,7 +41,7 @@ naBackupToJson est disponible sous deux formes, dans la page **Releases** du dé
 | :--- | :--- |
 | `naBackupToJson-<version>-setup-win-x64.exe` | Installateur. L'installation pour l'utilisateur courant ne nécessite pas de droits d'administration. |
 | `naBackupToJson-<version>-portable-win-x64.zip` | Version portable. Les réglages sont enregistrés dans le dossier de l'application, par exemple sur une clé USB. |
-| `naBackupToJson-<version>-linux-amd64.deb` | Paquet Ubuntu : entrée dans le menu des applications et commandes `naBackupToJson` et `naBackupToJson-cli`. |
+| `naBackupToJson-<version>-linux-amd64.deb` | Paquet Ubuntu : entrée dans le menu des applications, ouverture des fichiers `.na` par double-clic et commandes `naBackupToJson` et `naBackupToJson-cli`. |
 | `naBackupToJson-<version>-portable-linux-x64.tar.gz` | Version portable Linux. Les réglages sont enregistrés dans le dossier de l'application. |
 
 Pour installer et utiliser naBackupToJson :
@@ -93,7 +93,7 @@ The application allows you to:
 - **Identify** the firewall of each backup: model and firmware shown as soon as it is selected, and optionally written to the JSON with the serial number and backup date,
 - **Automate** conversion and comparison from the command line.
 
-![Comparison of two backups](docs/images/en/06-comparaison-unifiee.png)
+![Comparison of two backups](Docs/images/en/06-comparaison-unifiee.png)
 
 > [!IMPORTANT]
 > Backups are processed only on the workstation. No data is sent over the network and passwords are never saved.
@@ -114,7 +114,7 @@ naBackupToJson is available in two forms, on the repository **Releases** page:
 | :--- | :--- |
 | `naBackupToJson-<version>-setup-win-x64.exe` | Installer. Installing for the current user does not require administrator rights. |
 | `naBackupToJson-<version>-portable-win-x64.zip` | Portable version. Settings are saved in the application folder, for example on a USB drive. |
-| `naBackupToJson-<version>-linux-amd64.deb` | Ubuntu package: applications menu entry and the `naBackupToJson` and `naBackupToJson-cli` commands. |
+| `naBackupToJson-<version>-linux-amd64.deb` | Ubuntu package: applications menu entry, `.na` files opened by double-click, and the `naBackupToJson` and `naBackupToJson-cli` commands. |
 | `naBackupToJson-<version>-portable-linux-x64.tar.gz` | Linux portable version. Settings are saved in the application folder. |
 
 To install and use naBackupToJson:
